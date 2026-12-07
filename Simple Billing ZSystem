@@ -1,0 +1,97 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyMiW3qVifEhwcArfsBYNcG0",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/HassanALi-byte/python-program/blob/main/Simple%20Billing%20ZSystem\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "id": "p9jhg1jqoeG0"
+      },
+      "outputs": [],
+      "source": [
+        "import numpy as np"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "price1 = float(input(\"Enter the price of Item 1 in Rs:\"))\n",
+        "quantity1 = int(input(\"Enter the quantity of the first item\"))\n",
+        "price2 = float(input(\"Enter the price of Item 2 in Rs:\"))\n",
+        "quantity2 = int(input(\"Enter the quantity of the second item:\"))\n",
+        "total1 = price1*quantity1\n",
+        "total2 = price2*quantity2\n",
+        "grand_total = total1+total2\n",
+        "if grand_total>1000:\n",
+        "              discount = grand_total*0.10\n",
+        "else:\n",
+        "    discount=0\n",
+        "final_total = grand_total-discount\n",
+        "print(\"----GROCERY BILL----\")\n",
+        "print(\"Item 1 total:Rs\",total1)\n",
+        "print(\"Item 2 total:Rs\",total2)\n",
+        "print(\"Grand Total:Rs\",grand_total)\n",
+        "print(\"Dicount:Rs\",discount)\n",
+        "print(\"Final Total:Rs\",final_total)\n",
+        "if total1>total2:\n",
+        "      print(\"Item 1 is more expensive\")\n",
+        "elif total1<total2:\n",
+        "    print(\"Item 2 is more expensive\")\n",
+        "else:\n",
+        "    print(\"Both of the items have the same total cost\")\n"
+      ],
+      "metadata": {
+        "id": "k1jvaO4dfbbR",
+        "outputId": "a5462d26-8d91-4ae6-a2b0-413c9073836b",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        }
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the price of Item 1 in Rs:120\n",
+            "Enter the quantity of the first item5\n",
+            "Enter the price of Item 2 in Rs:500\n",
+            "Enter the quantity of the second item:6\n",
+            "----GROCERY BILL----\n",
+            "Item 1 total:Rs 600.0\n",
+            "Item 2 total:Rs 3000.0\n",
+            "Grand Total:Rs 3600.0\n",
+            "Dicount:Rs 360.0\n",
+            "Final Total:Rs 3240.0\n",
+            "Item 2 is more expensive\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
